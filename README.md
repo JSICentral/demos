@@ -1,6 +1,6 @@
 # JSI demos
 
-Old-skool demos by **JSI (Jam and Spen Incorporated)**, in the spirit of the 80s and 90s Amiga, C64 and 8-bit scene.
+Old-skool demos by **JSI (Jam and Spen Incorporated)**, in the spirit of the 80s and 90s Amiga, C64, 8-bit and 16-bit scene.
 They run in a web browser, and all the code is here so you can see how we did it.
 
 ## [▶ Watch Go Go Santa!](https://jsicentral.github.io/demos/go-go-santa/)
