@@ -1,5 +1,7 @@
 # Go Go Santa!
 
+**[▶ Watch it in your browser](https://jsicentral.github.io/demos/go-go-santa/)**
+
 A low-poly Christmas demo by **JSI (Jam and Spen Incorporated)**, December 2026.
 
 Santa oversleeps inside a giant snowy JSI. Rudolph wakes him up, the sleigh takes off, the presents get
@@ -12,7 +14,7 @@ spin every 3D model and see its wireframe.
 
 ## Run it
 
-Open `index.html` in a browser. There is nothing to build or install, but you do need to be online the first
+To run your own copy, open `index.html` in a browser. There is nothing to build or install, but you do need to be online the first
 time, because three.js loads from a CDN.
 
 | Key | Does |
@@ -40,6 +42,7 @@ The only stored pictures are the three pixel-art logos, and `logos/` has the scr
 | `show.js` | The model turntable and wireframe scan |
 | `font.js` | The few letters used for the 3D speech |
 | `index.html` | The page that ties it together |
+| `jsi-gogosanta.nfo`, `file_id.diz` | The scene info files |
 
 **The film is a function of time.** `film.js` takes a time in seconds and works out the whole picture for
 that moment. Nothing depends on the frame before, so you can jump anywhere. Try `seek(42)` in the browser
